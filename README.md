@@ -13,8 +13,8 @@ New Era University College · Malaysia
 <br/>
 
 <a href="#about">About</a> ·
-<a href="#skills">Skills</a> ·
-<a href="#projects">Projects</a> ·
+<a href="#technical-skills">Skills</a> ·
+<a href="#featured-projects">Projects</a> ·
 <a href="#internship">Internship</a> ·
 <a href="#contact">Contact</a>
 
