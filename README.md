@@ -107,20 +107,6 @@ A mobile application for displaying product information.
 
 ---
 
-### 6. SQL & Git Practice
-
-[GitHub Repository](https://github.com/0252aiting-sudo/git-practice)
-
-Practice projects involving database queries and version control.
-
-- SQL queries for department and salary reports.
-- Python programming practice.
-- Git and GitHub workflow.
-
-`SQL` `Python` `Git`
-
----
-
 ## Internship
 
 **Availability:** 1 February – 23 April 2027
@@ -138,6 +124,10 @@ I look forward to learning from experienced developers, improving my problem-sol
 ## Connect With Me
 
 <div align="center">
+
+<a href="mailto:0252aiting@gmail.com">
+<img src="https://img.shields.io/badge/Email-0252aiting%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
 <a href="https://www.linkedin.com/in/goh-ai-ting-6128b93ab/">
 <img src="https://img.shields.io/badge/LinkedIn-Profile-4F46E5?style=for-the-badge&logo=linkedin&logoColor=white" />
