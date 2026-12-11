@@ -1,68 +1,109 @@
-<h1 align="center">Ai Ting</h1>
+<br/>
+
+<h1 align="center">Goh Ai Ting</h1>
 
 <p align="center">
-  Diploma in Computer Science · New Era University College<br/>
-  <sub>Software Development &nbsp;•&nbsp; Web Development</sub>
+  Computer Science Student &nbsp;·&nbsp; New Era University College
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/goh-ai-ting-6128b93ab/"><img src="https://img.shields.io/badge/LinkedIn-Connect-F4A6C0?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <img src="https://img.shields.io/badge/Internship-Jan_2027_(3_months)-FFD6E4?style=flat-square&labelColor=F4A6C0" />
+  <a href="https://www.linkedin.com/in/goh-ai-ting-6128b93ab/">LinkedIn</a>
+  &nbsp;&nbsp;/&nbsp;&nbsp;
+  <a href="https://github.com/0252aiting-sudo">GitHub</a>
 </p>
 
 <br/>
 
-### ✨ About
-
-I'm a Computer Science student who enjoys building things that are useful and look good.
-Right now I'm improving my **programming**, **database** and **software development** skills, and I'm
-**looking for a 3-month internship starting late January 2027.**
+---
 
 <br/>
 
-### 🧰 Skills
-
-| | |
-|:--|:--|
-| **Languages** | `C++` &nbsp; `Java` &nbsp; `Python` &nbsp; `JavaScript (basic)` |
-| **Web** | `HTML` &nbsp; `CSS` |
-| **Mobile** | `Flutter` &nbsp; `Dart` (basic) |
-| **Database** | `SQL` &nbsp; `MySQL` |
-| **Tools** | `Git` &nbsp; `GitHub` &nbsp; `VS Code` &nbsp; `MySQL Workbench` |
+<p align="center">
+  <sub>AVAILABILITY</sub><br/>
+  <b>Internship · 1 February – 23 April 2027</b>
+</p>
 
 <br/>
 
-### 📁 Projects
+---
 
-<table>
+<br/>
+
+<p align="center">
+  <sub>ABOUT</sub>
+</p>
+
+<p align="center">
+  Diploma in Computer Science student with an interest in<br/>
+  software development and web development.<br/>
+  Currently strengthening my programming, database<br/>
+  and software engineering skills.
+</p>
+
+<br/>
+
+---
+
+<br/>
+
+<p align="center">
+  <sub>SKILLS</sub>
+</p>
+
+<p align="center">
+  <b>Languages</b> &nbsp; C++ · Java · Python · JavaScript<br/>
+  <b>Web</b> &nbsp; HTML · CSS<br/>
+  <b>Mobile</b> &nbsp; Flutter · Dart<br/>
+  <b>Database</b> &nbsp; SQL · MySQL<br/>
+  <b>Tools</b> &nbsp; Git · GitHub · VS Code · MySQL Workbench
+</p>
+
+<br/>
+
+---
+
+<br/>
+
+<p align="center">
+  <sub>SELECTED WORK</sub>
+</p>
+
+<table align="center">
   <tr>
     <td width="50%" valign="top">
-      <h4>📊 <a href="https://github.com/0252aiting-sudo/eduinsight-student-performance">EduInsight</a></h4>
+      <b><a href="https://github.com/0252aiting-sudo/eduinsight-student-performance">EduInsight</a></b><br/>
+      <sub>Student performance analysis</sub><br/><br/>
       Python application for analysing student academic performance.
-      <br/><sub><code>Python</code></sub>
     </td>
     <td width="50%" valign="top">
-      <h4>🎨 <a href="https://github.com/0252aiting-sudo/Web-Design">Web Design</a></h4>
+      <b><a href="https://github.com/0252aiting-sudo/Web-Design">Web Design</a></b><br/>
+      <sub>HTML · CSS</sub><br/><br/>
       Shopee website redesign and TechVantage Solutions.
-      <br/><sub><code>HTML</code> <code>CSS</code></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>📱 <a href="https://github.com/0252aiting-sudo/flutter-product-listing">Flutter Product Listing</a></h4>
-      Simple product listing app built with Flutter and Dart.
-      <br/><sub><code>Flutter</code> <code>Dart</code></sub>
+      <b><a href="https://github.com/0252aiting-sudo/flutter-product-listing">Flutter Product Listing</a></b><br/>
+      <sub>Flutter · Dart</sub><br/><br/>
+      Product listing application for mobile.
     </td>
     <td width="50%" valign="top">
-      <h4>☕ <a href="https://github.com/0252aiting-sudo/mystar-cafe">MyStar Café</a></h4>
-      Java console app for ordering, price calculation and receipts.
-      <br/><sub><code>Java</code></sub>
+      <b><a href="https://github.com/0252aiting-sudo/mystar-cafe">MyStar Café</a></b><br/>
+      <sub>Java</sub><br/><br/>
+      Café ordering system with order calculation and receipts.
     </td>
   </tr>
 </table>
 
 <br/>
 
+---
+
+<br/>
+
 <p align="center">
-  <sub>Thanks for stopping by 🌸</sub>
+  <sub>Open to opportunities. Feel free to reach out via
+  <a href="https://www.linkedin.com/in/goh-ai-ting-6128b93ab/">LinkedIn</a>.</sub>
 </p>
+
+<br/>
