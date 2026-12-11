@@ -177,7 +177,7 @@ I'm looking forward to learning from experienced developers, improving my proble
 <div align="center">
 
 <a href="mailto:0252aiting@gmail.com">
-<img src="https://img.shields.io/badge/Email-0252aiting@gmail.com%20Me-6366F1?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/Email-0252aiting@gmail.com-6366F1?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 <a href="https://www.linkedin.com/in/goh-ai-ting-6128b93ab/">
