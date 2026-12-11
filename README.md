@@ -1,107 +1,158 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,12,20&height=200&section=header&text=GOH%20AI%20TING&fontSize=48&fontColor=ffffff&fontAlignY=42&desc=Computer%20Science%20Student%20%7C%20Aspiring%20Software%20Developer&descSize=16&descAlignY=65" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E293B,100:6366F1&height=220&section=header&text=GOH%20AI%20TING&fontSize=50&fontColor=ffffff&fontAlignY=40&desc=Computer%20Science%20Student%20%7C%20Aspiring%20Software%20Developer&descSize=16&descAlignY=62" width="100%" />
 
-### Diploma in Computer Science
+**Diploma in Computer Science**
+
 New Era University College · Malaysia
 
 **Available for Internship**
-
+ 
 1 February – 23 April 2027
+
+<br/>
+
+<a href="#about">About</a> ·
+<a href="#skills">Skills</a> ·
+<a href="#projects">Projects</a> ·
+<a href="#internship">Internship</a> ·
+<a href="#contact">Contact</a>
 
 </div>
 
 ---
 
-## About Me
+## About
 
 I'm a Diploma in Computer Science student interested in software and web development.
 
-I enjoy building practical applications and exploring different technologies through academic and personal projects. I have experience working with programming languages, databases, web technologies and desktop applications.
-
-I'm currently looking for an internship where I can improve my technical skills, gain real-world experience and contribute to a development team.
+I enjoy turning ideas into practical applications and exploring different technologies through academic and personal projects. I'm looking for an internship where I can apply my knowledge, gain real-world experience and continue growing as a developer.
 
 ## Technical Skills
 
-| Category | Technologies |
-|---|---|
-| Programming | Python, Java, C++ |
-| Web Development | HTML, CSS, Basic JavaScript |
-| Mobile Development | Basic Flutter / Dart |
-| Database | MySQL, SQL |
-| Data Analysis | Pandas, Matplotlib |
-| Tools | Git, GitHub, VS Code, MySQL Workbench, Unity |
+**Programming**
+
+![Python](https://img.shields.io/badge/Python-334155?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-334155?style=flat-square&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-334155?style=flat-square&logo=cplusplus&logoColor=white)
+
+**Web Development**
+
+![HTML5](https://img.shields.io/badge/HTML5-475569?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-475569?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript_Basic-475569?style=flat-square&logo=javascript&logoColor=white)
+
+**Mobile Development**
+
+![Flutter](https://img.shields.io/badge/Flutter_Basic-64748B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart_Basic-64748B?style=flat-square&logo=dart&logoColor=white)
+
+**Database & Tools**
+
+![MySQL](https://img.shields.io/badge/MySQL-334155?style=flat-square&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-334155?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-334155?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-334155?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-334155?style=flat-square&logo=unity&logoColor=white)
 
 ---
 
 ## Featured Projects
 
-### 1. Internship Information & Progress Tracking System
+### 01 · Internship Information & Progress Tracking System
 
-[GitHub Repository](https://github.com/0252aiting-sudo/internship_system) · [Live Demo](https://internship-system-3og6.onrender.com)
+[Repository](https://github.com/0252aiting-sudo/internship_system) · [Live Demo](https://internship-system-3og6.onrender.com)
 
 A web-based platform for managing internship information and tracking student progress.
+
+<details>
+<summary><strong>View project highlights</strong></summary>
 
 - Separate dashboards for students, lecturers and administrators.
 - Internship opportunity and document management.
 - Weekly training records and report submissions.
 - Lecturer progress monitoring.
+- Deployed on Render with TiDB Cloud database.
+
+</details>
 
 `Python` `Flask` `MySQL` `TiDB Cloud` `HTML` `CSS`
 
 ---
 
-### 2. EduInsight – Student Analytics System
+### 02 · EduInsight – Student Analytics System
 
-[GitHub Repository](https://github.com/0252aiting-sudo/eduinsight-student-performance)
+[Repository](https://github.com/0252aiting-sudo/eduinsight-student-performance)
 
-A student performance analytics application using the UCI Student Performance Dataset.
+A desktop application for analysing student performance using the UCI Student Performance Dataset.
+
+<details>
+<summary><strong>View project highlights</strong></summary>
 
 - Grade distribution and pass/fail dashboard.
 - Student search and performance analysis.
 - Scholarship eligibility lookup.
 - Data visualisation and report generation.
+- AI-generated performance comments with rule-based fallback.
+
+</details>
 
 `Python` `Pandas` `Matplotlib` `PyWebView` `HTML` `CSS` `JavaScript`
 
 ---
 
-### 3. Web Design Projects
+### 03 · Web Design Projects
 
-[GitHub Repository](https://github.com/0252aiting-sudo/Web-Design)
+[Repository](https://github.com/0252aiting-sudo/Web-Design)
 
 A collection of website development projects.
 
-- **Shopee Website Redesign** – Multi-page e-commerce website.
+<details>
+<summary><strong>View project highlights</strong></summary>
+
+- **Shopee Website Redesign** – Multi-page static e-commerce website.
 - **TechVantage Solutions** – Responsive consulting website developed in a team of three.
+- Includes Flexbox, CSS Grid and a mobile hamburger menu.
+
+</details>
 
 `HTML` `CSS` `JavaScript`
 
 ---
 
-### 4. MyStar Café
+### 04 · MyStar Café
 
-[GitHub Repository](https://github.com/0252aiting-sudo/mystar-cafe)
+[Repository](https://github.com/0252aiting-sudo/mystar-cafe)
 
 A Java console-based café ordering system.
+
+<details>
+<summary><strong>View project highlights</strong></summary>
 
 - Browse menu items and place orders.
 - Manage multiple items and quantities.
 - Calculate order totals and generate receipts.
 
+</details>
+
 `Java` `OOP` `ArrayList`
 
 ---
 
-### 5. Flutter Product Listing
+### 05 · Flutter Product Listing
 
-[GitHub Repository](https://github.com/0252aiting-sudo/flutter-product-listing)
+[Repository](https://github.com/0252aiting-sudo/flutter-product-listing)
 
 A mobile application for displaying product information.
 
-- Product images and descriptions.
-- Product prices and availability.
+<details>
+<summary><strong>View project highlights</strong></summary>
+
+- Display product images and descriptions.
+- Show product prices and availability.
 - Flutter-based user interface.
+
+</details>
 
 `Flutter` `Dart`
 
@@ -111,36 +162,34 @@ A mobile application for displaying product information.
 
 **Availability:** 1 February – 23 April 2027
 
-**Interested Areas:**
+**Interested Areas**
 - Software Development
 - Web Development
 - Backend Development
 - Database Management
 
-I look forward to learning from experienced developers, improving my problem-solving skills and contributing to real-world projects.
+I'm looking forward to learning from experienced developers, improving my problem-solving skills and contributing to real-world projects.
 
 ---
 
-## Connect With Me
+## Contact
 
 <div align="center">
 
 <a href="mailto:0252aiting@gmail.com">
-<img src="https://img.shields.io/badge/Email-0252aiting%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/Email-Contact%20Me-6366F1?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 <a href="https://www.linkedin.com/in/goh-ai-ting-6128b93ab/">
-<img src="https://img.shields.io/badge/LinkedIn-Profile-4F46E5?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-Connect-475569?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
 <a href="https://github.com/0252aiting-sudo">
-<img src="https://img.shields.io/badge/GitHub-Profile-24292e?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-Profile-334155?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-</div>
+<br/><br/>
 
-<div align="center">
-
-<sub>Thanks for visiting my profile!</sub>
+<sub>Thanks for visiting my portfolio.</sub>
 
 </div>
