@@ -1,78 +1,68 @@
-<div align="center">
+<h1 align="center">Ai Ting</h1>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=200&section=header&text=Hi,%20I'm%20Ai%20Ting&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Science%20Student%20%7C%20Aspiring%20Software%20Developer&descSize=16&descAlignY=58" width="100%" alt="header" />
+<p align="center">
+  Diploma in Computer Science · New Era University College<br/>
+  <sub>Software Development &nbsp;•&nbsp; Web Development</sub>
+</p>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=8E6CEF&center=true&vCenter=true&width=520&lines=Software+Development;Web+Development;Always+learning,+one+commit+at+a+time" alt="Typing SVG" />
-</a>
-
-<br/>
-
-![Location](https://img.shields.io/badge/📍_Malaysia-8E6CEF?style=for-the-badge)
-![Status](https://img.shields.io/badge/🔍_Open_to_Internship-Jan_2027-2ea44f?style=for-the-badge)
-
-</div>
-
----
-
-## 👩‍💻 About Me
-
-- 🎓 Diploma in Computer Science student at **New Era University College**
-- 💻 Interested in **Software Development** and **Web Development**
-- 🌱 Currently improving my programming, database and software development skills
-- 🔍 Looking for a **3-month internship** starting in **late January 2027**
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-**Languages**
-
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-**Web & Mobile**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-
-**Database & Tools**
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-</div>
-
----
-
-## 📂 Featured Projects
-
-| Project | Description | Tech |
-|:--|:--|:--|
-| 📊 [**EduInsight**](https://github.com/0252aiting-sudo/eduinsight-student-performance) | Python application for analysing student academic performance | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) |
-| 🎨 [**Web Design**](https://github.com/0252aiting-sudo/Web-Design) | Shopee website redesign and TechVantage Solutions site | ![HTML](https://img.shields.io/badge/-HTML-E34F26?logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/-CSS-1572B6?logo=css3&logoColor=white) |
-| 📱 [**Flutter Product Listing**](https://github.com/0252aiting-sudo/flutter-product-listing) | Simple product listing app built with Flutter and Dart | ![Flutter](https://img.shields.io/badge/-Flutter-02569B?logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/-Dart-0175C2?logo=dart&logoColor=white) |
-| ☕ [**MyStar Café**](https://github.com/0252aiting-sudo/mystar-cafe) | Java console app for menu selection, order calculation and receipt generation | ![Java](https://img.shields.io/badge/-Java-ED8B00?logo=openjdk&logoColor=white) |
-
----
-
-## 📫 Let's Connect
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-0252aiting--sudo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/0252aiting-sudo)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ai_Ting-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/goh-ai-ting-6128b93ab/)
+<p align="center">
+  <a href="https://www.linkedin.com/in/goh-ai-ting-6128b93ab/"><img src="https://img.shields.io/badge/LinkedIn-Connect-F4A6C0?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <img src="https://img.shields.io/badge/Internship-Jan_2027_(3_months)-FFD6E4?style=flat-square&labelColor=F4A6C0" />
+</p>
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=100&section=footer" width="100%" alt="footer" />
+### ✨ About
 
-</div>
+I'm a Computer Science student who enjoys building things that are useful and look good.
+Right now I'm improving my **programming**, **database** and **software development** skills, and I'm
+**looking for a 3-month internship starting late January 2027.**
+
+<br/>
+
+### 🧰 Skills
+
+| | |
+|:--|:--|
+| **Languages** | `C++` &nbsp; `Java` &nbsp; `Python` &nbsp; `JavaScript (basic)` |
+| **Web** | `HTML` &nbsp; `CSS` |
+| **Mobile** | `Flutter` &nbsp; `Dart` (basic) |
+| **Database** | `SQL` &nbsp; `MySQL` |
+| **Tools** | `Git` &nbsp; `GitHub` &nbsp; `VS Code` &nbsp; `MySQL Workbench` |
+
+<br/>
+
+### 📁 Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>📊 <a href="https://github.com/0252aiting-sudo/eduinsight-student-performance">EduInsight</a></h4>
+      Python application for analysing student academic performance.
+      <br/><sub><code>Python</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🎨 <a href="https://github.com/0252aiting-sudo/Web-Design">Web Design</a></h4>
+      Shopee website redesign and TechVantage Solutions.
+      <br/><sub><code>HTML</code> <code>CSS</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>📱 <a href="https://github.com/0252aiting-sudo/flutter-product-listing">Flutter Product Listing</a></h4>
+      Simple product listing app built with Flutter and Dart.
+      <br/><sub><code>Flutter</code> <code>Dart</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4>☕ <a href="https://github.com/0252aiting-sudo/mystar-cafe">MyStar Café</a></h4>
+      Java console app for ordering, price calculation and receipts.
+      <br/><sub><code>Java</code></sub>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<p align="center">
+  <sub>Thanks for stopping by 🌸</sub>
+</p>
